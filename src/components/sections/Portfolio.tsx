@@ -19,19 +19,10 @@ interface Project {
 
 export const projects: Project[] = [
   {
-    id: 1,
-    title: "Data Analytics Dashboard",
-    category: "Web Development",
-    image: "https://i.ibb.co/xSKytdGZ/image.png",
-    description: "Interactive dashboard for data visualization using React, Node.js, MongoDB, and D3.js.",
-    clientName: "LaLiga Analytics",
-    link: "https://laliga-analytics.vercel.app"
-  },
-  {
     id: 2,
     title: "Recommendation System",
     category: "AI Solutions",
-    image: "https://i.ibb.co/7drNrrbS/image.png",
+    image: "/portfolio/7drNrrbS.png",
     description: "Games recommendation system based on user preferences using React, Node.js, MongoDB, Express, Python, and Flask.",
     clientName: "GameFlix",
     link: "https://gameflix-six.vercel.app/"
@@ -40,7 +31,7 @@ export const projects: Project[] = [
     id: 3,
     title: "Attendance System",
     category: "AI Solutions",
-    image: "https://i.ibb.co/Tx1dGLM6/image.png",
+    image: "/portfolio/Tx1dGLM6.png",
     description: "Attendance system using face recognition technology with React, Firebase, OpenCV, and Python.",
     clientName: "Smart Canteen",
     link: "https://smartcanteenversion2.vercel.app/"
@@ -49,7 +40,7 @@ export const projects: Project[] = [
     id: 4,
     title: "Portfolio Techy",
     category: "Portfolio",
-    image: "https://i.ibb.co/spgDY4cQ/image.png",
+    image: "/portfolio/spgDY4cQ.png",
     description: "Modern portfolio website for tech enthusiasts with customizable sections.",
     clientName: "Tech Professionals",
     link: "https://harishkarthik1515.github.io/modern_port_1/"
@@ -58,25 +49,16 @@ export const projects: Project[] = [
     id: 5,
     title: "The Modern Portfolio",
     category: "Portfolio",
-    image: "https://i.ibb.co/1fPd5D0p/image.png",
+    image: "/portfolio/1fPd5D0p.png",
     description: "A sleek and modern portfolio website with a clean, professional design.",
     clientName: "Creative Professionals",
     link: "https://harishkarthik1515.github.io/modern_port_2/"
   },
   {
-    id: 6,
-    title: "Portfolio Fashion",
-    category: "Portfolio",
-    image: "https://i.ibb.co/20GcHg3X/image.png",
-    description: "A stylish portfolio designed specifically for fashion enthusiasts and professionals.",
-    clientName: "Fashion Designers",
-    link: "https://harishkarthik1515.github.io/modern_port_3/"
-  },
-  {
     id: 7,
     title: "Portfolio Pro",
     category: "Portfolio",
-    image: "https://i.ibb.co/G49JhPm4/image.png",
+    image: "/portfolio/G49JhPm4.png",
     description: "Modern portfolio template for creative professionals with customizable sections, mobile responsiveness, and SEO optimization.",
     clientName: "Hardy",
     link: "https://hardy-gilt.vercel.app"
@@ -85,7 +67,7 @@ export const projects: Project[] = [
     id: 8,
     title: "Business Plus",
     category: "Web Development",
-    image: "https://i.ibb.co/gbPpyNxb/image.png",
+    image: "/portfolio/gbPpyNxb.png",
     description: "Professional business website featuring contact forms, analytics integration, and comprehensive product showcase.",
     clientName: "All Is Well",
     link: "https://alliswell-lac.vercel.app/"
@@ -94,7 +76,7 @@ export const projects: Project[] = [
     id: 9,
     title: "Final Year Project",
     category: "E-Commerce",
-    image: "https://i.ibb.co/d4MG1TTd/image.png",
+    image: "/portfolio/d4MG1TTd.png",
     description: "Comprehensive project solution for computer science students with shopping cart, payment integration, and inventory management.",
     clientName: "LaLiga Analytics",
     link: "https://laliga-analytics.vercel.app/"
