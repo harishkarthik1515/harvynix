@@ -21,7 +21,7 @@ const teamMembers: TeamMember[] = [
     id: 1,
     name: 'Harish Karthik D',
     role: 'Founder & CEO',
-    image: 'https://i.ibb.co/PvrbsPwH/IMG-20231004-214348.jpg',
+    image: '/team/IMG-20231004-214348.jpg',
     description: 'Visionary leader  in tech innovation and business strategy.',
     socials: {
       twitter: '#',
@@ -34,7 +34,7 @@ const teamMembers: TeamMember[] = [
     id: 2,
     name: 'Dhanyashree S',
     role: 'CTO',
-    image: 'https://i.ibb.co/1f5StKZK/D.jpg',
+    image: '/team/D.jpg',
     description: 'Tech enthusiast and architect behind our cutting-edge solutions with a passion for innovation.',
     socials: {
       twitter: '#',
@@ -47,7 +47,7 @@ const teamMembers: TeamMember[] = [
     id: 3,
     name: 'Siddhartha Buddala',
     role: 'Design Lead',
-    image: 'https://i.ibb.co/TqTT76SR/IMG-6679.jpg',
+    image: '/team/IMG-6679.jpg',
     description: 'Award-winning designer with a keen eye for aesthetics and user-centered approach.',
     socials: {
       twitter: '#',

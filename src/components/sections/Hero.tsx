@@ -179,7 +179,7 @@ const Hero: React.FC = () => {
                     } animate-ping opacity-30`}></div>
                     <div className="flex items-center justify-center w-full h-full">
                       <img 
-                        src="https://i.ibb.co/JFthZwhP/My-Chat-GPT-image-2-removebg-preview.png" 
+                        src="/logo.png" 
                         alt="Logo" 
                         className="w-14 h-14 md:w-20 md:h-20 lg:w-24 lg:h-24 object-contain -ml-1 md:-ml-2"
                       />
