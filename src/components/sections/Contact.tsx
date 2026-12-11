@@ -333,9 +333,9 @@ const Contact: React.FC = () => {
                     <h4 className={`text-lg font-medium ${
                       isDarkMode ? 'text-white' : 'text-gray-900'
                     }`}>Email</h4>
-                    <a href="mailto:info@harvynix.com" className={`${
+                    <a href="mailto:harishkarthik1515@gmail.com" className={`${
                       isDarkMode ? 'text-gray-300 hover:text-blue-400' : 'text-gray-600 hover:text-blue-600'
-                    } transition-colors`}>info@harvynix.com</a>
+                    } transition-colors`}>harishkarthik1515@gmail.com</a>
                   </div>
                 </div>
                 
@@ -351,7 +351,7 @@ const Contact: React.FC = () => {
                     <h4 className={`text-lg font-medium ${
                       isDarkMode ? 'text-white' : 'text-gray-900'
                     }`}>Phone</h4>
-                    <p className={isDarkMode ? 'text-gray-300' : 'text-gray-600'}>+1 (555) 123-4567</p>
+                    <p className={isDarkMode ? 'text-gray-300' : 'text-gray-600'}>+91 98849 95814</p>
                   </div>
                 </div>
                 
@@ -367,7 +367,7 @@ const Contact: React.FC = () => {
                     <h4 className={`text-lg font-medium ${
                       isDarkMode ? 'text-white' : 'text-gray-900'
                     }`}>Location</h4>
-                    <p className={isDarkMode ? 'text-gray-300' : 'text-gray-600'}>123 Innovation Way<br />Tech District, CA 94103</p>
+                    <p className={isDarkMode ? 'text-gray-300' : 'text-gray-600'}>46A, Krishna Nagar, 1st Main Road,<br />Perumbakkam, near Medavakkam,<br />Chennai 600100</p>
                   </div>
                 </div>
                 
