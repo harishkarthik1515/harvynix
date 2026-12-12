@@ -1,5 +1,5 @@
 import React from 'react';
-import { Star, Quote, Users, Code2,UserPlus, Briefcase } from 'lucide-react';
+import { Quote, Users, Code2,UserPlus, Briefcase } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { useThemeStore } from '../../store/themeStore';
 import { Swiper, SwiperSlide } from 'swiper/react';
@@ -11,9 +11,7 @@ interface Testimonial {
   name: string;
   role: string;
   company: string;
-  image: string;
   content: string;
-  rating: number;
 }
 
 interface Metric {
@@ -26,39 +24,31 @@ interface Metric {
 const testimonials: Testimonial[] = [
   {
     id: 1,
-    name: "Sarah Johnson",
-    role: "CEO",
-    company: "TechVision Inc.",
-    image: "https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg",
-    content: "Harvynix transformed our digital presence completely. Their innovative solutions and attention to detail exceeded our expectations.",
-    rating: 5
+    name: "Aravind Kumar",
+    role: "GameFlix – Recommendation System",
+    company: "Chennai, Tamil Nadu, India",
+    content: "Hardy did an excellent job bringing our recommendation system to life. The platform delivers relevant game suggestions with a smooth user experience. His understanding of AI and attention to detail really impressed us. Highly recommended!"
   },
   {
     id: 2,
-    name: "Michael Chen",
-    role: "Marketing Director",
-    company: "Global Solutions",
-    image: "https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg",
-    content: "Working with Harvynix was a game-changer for our business. Their team's expertise and dedication delivered exceptional results.",
-    rating: 5
+    name: "Nivetha Raj",
+    role: "Smart Canteen – Attendance System",
+    company: "Coimbatore, Tamil Nadu, India",
+    content: "Working with Hardy was a great experience. He transformed our canteen management concept into a smart and efficient system. The implementation was smooth, and the final result exceeded our expectations. Truly appreciate his dedication!"
   },
   {
     id: 3,
-    name: "Emily Rodriguez",
-    role: "Product Manager",
-    company: "InnovateLab",
-    image: "https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg",
-    content: "The level of creativity and technical excellence Harvynix brings to each project is remarkable. They're truly industry leaders.",
-    rating: 5
+    name: "Daniel Williams",
+    role: "Portfolio Pro (Hardy)",
+    company: "London, United Kingdom",
+    content: "I was impressed by the creativity and technical expertise behind Hardy's work. The portfolio design is modern, visually engaging, and incredibly smooth. He has a great eye for detail and knows how to turn ideas into reality."
   },
   {
     id: 4,
-    name: "David Thompson",
-    role: "CTO",
-    company: "Digital Dynamics",
-    image: "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg",
-    content: "The team at Harvynix consistently delivers outstanding results. Their technical expertise and innovative approach set them apart.",
-    rating: 5
+    name: "Michael Anderson",
+    role: "Business Plus (All Is Well)",
+    company: "Toronto, Canada",
+    content: "Hardy delivered a professional website that perfectly represents our business. The design is clean, responsive, and easy to navigate. Communication and execution were excellent throughout the process. I would definitely recommend his work!"
   }
 ];
 
@@ -200,12 +190,8 @@ const TestimonialsSection: React.FC = () => {
               </div>
 
               <div className="flex items-center mb-6">
-                <div className="relative w-16 h-16 rounded-full overflow-hidden mr-4 border-2 border-transparent">
-                  <img
-                    src={testimonial.image}
-                    alt={testimonial.name}
-                    className="w-full h-full object-cover"
-                  />
+                <div className="w-16 h-16 rounded-full mr-4 flex-shrink-0 flex items-center justify-center bg-gradient-to-br from-blue-500 to-indigo-600 text-white text-xl font-bold">
+                  {testimonial.name.split(' ').map((w) => w[0]).join('')}
                 </div>
                 <div>
                   <h3 className={`font-bold ${
@@ -221,15 +207,6 @@ const TestimonialsSection: React.FC = () => {
               <p className={`mb-6 ${
                 isDarkMode ? 'text-gray-300' : 'text-gray-600'
               }`}>{testimonial.content}</p>
-
-              <div className="flex items-center">
-                {[...Array(testimonial.rating)].map((_, i) => (
-                  <Star
-                    key={i}
-                    className="w-5 h-5 text-yellow-400 fill-current"
-                  />
-                ))}
-              </div>
             </div>
           </SwiperSlide>
         ))}
